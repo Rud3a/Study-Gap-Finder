@@ -1,0 +1,6 @@
+{
+  "name": "Margin",
+  "description": "An interactive prerequisite tree and warm editorial study notebook that pinpoints hidden foundational gaps from student courses and pasted syllabi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

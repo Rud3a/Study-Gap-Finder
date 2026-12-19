@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #F7F5F0;
+  --color-ivory: #FDFCFA;
+  --color-linen: #EFEBE2;
+  --color-hairline: #E2DBD0;
+  --color-hairline-strong: #CEC5B6;
+  --color-ink: #1F1E1B;
+  --color-graphite: #625E57;
+  --color-stone-muted: #827D73;
+  --color-botanical: #235347;
+  --color-botanical-hover: #1B4137;
+  --color-botanical-soft: #E8F0ED;
+  --color-gap: #A63A32;
+  --color-gap-soft: #F7ECEA;
+  --color-review: #9E5E0E;
+  --color-review-soft: #F8F0E3;
+  --color-solid: #2C5E8A;
+  --color-solid-soft: #EAF1F7;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-botanical);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-botanical);
+    outline-offset: 2px;
+  }
+}
+
+.notebook-grid {
+  background-color: #F4F1EA;
+  background-image: radial-gradient(rgba(31, 30, 27, 0.11) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.editorial-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
